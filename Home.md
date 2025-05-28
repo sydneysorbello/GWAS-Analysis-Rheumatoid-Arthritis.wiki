@@ -103,3 +103,11 @@ addition to the agreement in direction, the meta analysis returned more signific
 lowest p-value from rs660895 was 2.564e-55. These results are very promising and corroborate
 the expected findings within the 6p21.31 region.
 
+![](https://github.com/sydneysorbello/GWAS-Analysis-Rheumatoid-Arthritis/blob/main/figures/metaanalysis_summary_table.png)
+
+Once again, we visualized the data by creating a QQ plot and a manhattan plot (Figure 4). The
+QQ plot revealed a stronger lambda score than either of the initial GWAS analyses with a
+measurement of 1.043. This indicates that the significant findings saw a higher statistical power
+when combined into one analysis. Similarly in the Manhattan plot, we see an even stronger
+signal from chromosome 6 with the most significant SNP being on the order of 1e-55.
+
