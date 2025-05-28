@@ -1,5 +1,6 @@
 # Welcome to the GWAS-Analysis-Rheumatoid-Arthritis wiki!
 
+## Part 1: Data Preprocessing and PCA
 In this project, we will explore genetic data to investigate its relationship to Rheumatoid Arthritis
 (RA). In order to perform a proper GWAS analysis, we must first clean the data. There are
 multiple measurements used to filter data. We first filter for a minor allele frequency greater than
@@ -34,3 +35,28 @@ set at 0.01. PC1 had a p-value of 1.88738e-15, PC2 had a p-value of 1.33227e-15,
 p-value of 3.33067e-16, and PC8 yields a p-value of 0.00229878.
 
 ![](https://github.com/sydneysorbello/GWAS-Analysis-Rheumatoid-Arthritis/blob/main/figures/PCA_analysis.png)
+
+With respect to outliers, there is only one cluster in PC1 that raises concern. There is a clear
+separation in the cluster of individuals with PC1 measurement less than about -0.065 (Fig.1
+furthest right). For this reason we will decide to remove them from the dataset to avoid
+unnecessary noise. This cluster featured 66 individuals, 6 of which were in the case group. The
+resulting number of individuals is 1989 where 860 are cases and 1129 are controls.
+
+Although there were 4 significant PCs (PC1, PC2, PC4, PC8), 3 of the PCs were highly
+significant in their detection of differences between each PC. PC8 was moderately significant so,
+to reduce noise during the analysis, we recommend moving forward with PC1, PC2, and PC4
+only for further analysis.
+
+## Part 2: Sex-Stratified Analysis
+
+It is well known that females are affected by RA much more frequently than males. For this
+reason we will perform GWAS analysis on the respective populations individually. We expect
+there to be a slightly stronger signal from the female population, but roughly similar overall
+signals. To begin we add the principal components PC1, PC2, and PC4 to the covariate file so
+that we can call on them during the analysis.
+
+We stratify the covariate file by sex by separating the samples based on their assigned sex. In this
+dataset a 1 indicates male and a 2 indicates female. The result is two covariate files exclusive to
+the sex. We now perform GWAS on the male and female datasets using the same parameters. We
+cite the principal components as covariates and the confidence interval as 0.95.
+
