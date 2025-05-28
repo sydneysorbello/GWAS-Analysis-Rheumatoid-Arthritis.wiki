@@ -138,3 +138,18 @@ measurement was higher in European populations, consistent with the inheritance 
 (1.1359 compared to 1.0623). Both intercepts were below 1 indicating clean data with little effect
 from confounders (Table 3).
 
+![](https://github.com/sydneysorbello/GWAS-Analysis-Rheumatoid-Arthritis/blob/main/figures/ld_score_regression_summary_table.png)
+
+The various analyses throughout this project reflected previously published literature with
+respect to genetic association of RA. The genetic analysis studies yielded very strong results that
+would typically cause a mild warning sign. However, consistent validation of QC measurements
+as well as cross checking of variants reassured proper analysis. The genetic association and
+inheritance of RA was further supported through LD score regression, revealing subtle
+differences between populations self assigned to geographic locations. Further research may
+reveal more about polygenic risk factors or variants associated with RA at other locusts of the
+genome.
+
+### Work Cited:
+Okada, Y., Wu, D., Trynka, G. et al. Genetics of rheumatoid arthritis contributes to biology
+and drug discovery. Nature 506, 376–381 (2014).
+https://doi-org.ezproxy.bu.edu/10.1038/nature12873
