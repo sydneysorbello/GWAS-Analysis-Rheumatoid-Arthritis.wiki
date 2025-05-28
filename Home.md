@@ -111,3 +111,30 @@ measurement of 1.043. This indicates that the significant findings saw a higher 
 when combined into one analysis. Similarly in the Manhattan plot, we see an even stronger
 signal from chromosome 6 with the most significant SNP being on the order of 1e-55.
 
+![](https://github.com/sydneysorbello/GWAS-Analysis-Rheumatoid-Arthritis/blob/main/figures/metaanalysis_diagnostic_plots.png)
+
+## Part 3: LD Score Regression
+
+In order to investigate the heritability of RA we perform LD score regression. LD score
+regression utilizes statistical methods to estimate heritability and genetic correlations. We began
+analyzing the data collected from both European and Asian populations. This data was gathered
+from Okada et. al. who performed a study in 2014. We first process the datafile so that it is in the
+right format for measurement using sumstats.py. After the correct file format is obtained, we
+perform LD score regression using LDSC. An important note is that the UK BioBank SNP
+information was provided as reference from the European population. This decision was made as
+roughly 75% of the dataset were from the European population.
+
+The combined population revealed an estimated inheritance of 11%. A mean chi square of
+1.1703 indicates a strong polygenic trait and the intercept of below 1 shows little to no inflation
+from confounder. Overall this was a clean analysis (Table 3).
+
+The previous steps were repeated for the European and Asian populations individually. The
+analysis for the European population was provided the UK BioBank reference for EUR and the
+Asian population analysis was provided the UK BioBank reference for EAS. The individual
+analyses revealed similar results to the initial combined test. The Eurpoean population saw a
+much greater inheritance compared to the Asian population at 10.3% compared to only 4.9%.
+Both mean chi square statistics were above 1 indicating a strong polygenic trait. This
+measurement was higher in European populations, consistent with the inheritance findings
+(1.1359 compared to 1.0623). Both intercepts were below 1 indicating clean data with little effect
+from confounders (Table 3).
+
