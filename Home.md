@@ -60,3 +60,25 @@ dataset a 1 indicates male and a 2 indicates female. The result is two covariate
 the sex. We now perform GWAS on the male and female datasets using the same parameters. We
 cite the principal components as covariates and the confidence interval as 0.95.
 
+![](https://github.com/sydneysorbello/GWAS-Analysis-Rheumatoid-Arthritis/blob/main/figures/sex_stratified_qqplot.png)
+
+In order to visualize the results of the GWAS analysis, we make a QQ plot using the provided
+script from class. The QQ plot visualizes the quantiles of the data against the theoretical
+quantiles of the distribution. The QQ plots produced from both GWAS analyses show a very
+strong signal (Fig. 2). The actual p-values were much higher than expected as reflected in the
+lambda measurements. The female dataset received a lambda value of 1.035 and the male dataset
+1.026. Both measurements are above 1 indicating that the signal is likely significant. As
+expected, the female dataset has a slightly larger lambda value reflecting the known fact that
+women tend to have RA at a higher frequency than males.
+
+Moving forward in the analysis, we visualized a Manhattan plot for both analyses (Figure 3).
+This plot allows us to visualize and summarize the significant variants across the genome and
+help place their location. The p-values for each variant are plotted against the genomic locus.
+Variants are deemed significant when their p-value is less than 0.00000001. In both populations
+all significant variants are located on chromosome 6. This is consistent with previous findings
+showing the chromosome 6 region 6p21.31 to be linked to RA. The female population saw
+significant SNPs on the order of 1e-40. This is an incredibly significant finding as there are many
+SNPs that are also highly significant. The male population also saw highly significant SNPs.
+However, they were on the order of 1e-19. Both findings are highly interesting are the signal is
+very clean.
+
