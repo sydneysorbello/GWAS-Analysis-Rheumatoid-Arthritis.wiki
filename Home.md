@@ -82,3 +82,24 @@ SNPs that are also highly significant. The male population also saw highly signi
 However, they were on the order of 1e-19. Both findings are highly interesting are the signal is
 very clean.
 
+![](https://github.com/sydneysorbello/GWAS-Analysis-Rheumatoid-Arthritis/blob/main/figures/sex_stratified_manhattan_plot.png)
+
+To validate the results, we take a look at the 5 most significant SNPs from both populations. Three
+significant SNPs are shared between the populations. Among those SNPs, rs660895
+was the most significant in both populations with a p-value of 3.849e-40 and 5.905e-19 for the
+female and male populations respectively. As part of further validation we query SNPedia for the
+biological underpinning of the variant. Rs660895 has been associated with RA such that the
+minor allele is associated with an increased risk (https://www.snpedia.com/index.php/Rs660895).
+It is reported that individuals with the minor allele homozygosity are estimated to be at 6x higher
+risk for the disease.
+
+In order to compare the results from the two populations and further investigate significant
+variants, we will perform a meta analysis. First we reformat our files so that they can be read by
+the required program ‘metal’. During the analysis we provide the individual results from GWAS.
+The meta analysis yielded promising results as the top 10 most significant genes all agreed in
+effect direction between the two samples (Table 2). Here again, the top SNP is rs660895
+followed by other variants located on chromosome 6. Due to the significance of the variants in
+addition to the agreement in direction, the meta analysis returned more significant p-value. The
+lowest p-value from rs660895 was 2.564e-55. These results are very promising and corroborate
+the expected findings within the 6p21.31 region.
+
