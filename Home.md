@@ -33,3 +33,4 @@ component. This test yielded 4 significant principal components where the p-valu
 set at 0.01. PC1 had a p-value of 1.88738e-15, PC2 had a p-value of 1.33227e-15, PC4 yielded a
 p-value of 3.33067e-16, and PC8 yields a p-value of 0.00229878.
 
+![](https://github.com/sydneysorbello/GWAS-Analysis-Rheumatoid-Arthritis/blob/main/figures/PCA_analysis.png)
